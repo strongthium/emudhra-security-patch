@@ -45,8 +45,8 @@ The version is in [`VERSION`](../VERSION), at the top of the repository: four nu
 1. builds the four systems, `win-x64`, `win-arm64`, `linux-x64` and `linux-arm64`, and puts `README.md` and
    `LICENSE` beside each;
 2. tests `scan`, `revoke` and `restore` on Ubuntu (`update-ca-certificates`), on Fedora and Arch
-   (`update-ca-trust`), and on Windows. On Fedora, when OpenSSL 3 isn't installed, it also checks that the program
-   says to install it;
+   (`update-ca-trust`), and on Windows. On Fedora and Arch, when OpenSSL 3 isn't installed, it also checks that
+   the program says what to install;
 3. publishes the release `v<VERSION>`, with a `.zip` for each Windows build, a `.tar.gz` for each Linux one, and
    their `SHA256SUMS`.
 

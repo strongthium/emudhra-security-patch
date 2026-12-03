@@ -18,8 +18,9 @@ stops, with exit code `1`, before doing anything else:
 
 ```
 error: this needs OpenSSL 3 (libssl.so.3), which .NET reads certificates with, and it isn't installed.
-Fedora 45 and later come with OpenSSL 4, which .NET can't use yet. Install OpenSSL 3 beside it:
-  sudo dnf install openssl3-libs
+Fedora 45 and later, and Arch Linux, come with OpenSSL 4, which .NET can't use yet. Install OpenSSL 3 beside it:
+  sudo dnf install openssl3-libs     on Fedora
+  sudo pacman -S openssl-3           on Arch Linux
 On other distributions, install their OpenSSL 3 library (libssl3 on Debian and Ubuntu).
 ```
 
