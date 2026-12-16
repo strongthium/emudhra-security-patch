@@ -21,6 +21,7 @@ internal static class AboutCommand
           Strongthium Work      time tracking and invoicing      https://strongthium.com/time-tracking-invoicing-software
           Strongthium Registry  a Windows registry editor        https://strongthium.com/windows-registry-editor
           Strongthium DotCF     a CFML server on .NET            https://strongthium.com/cfml-server
+          Strongthium Music     a self-hosted music server       https://strongthium.com/self-hosted-music-server
           Strongthium Convey    video conferencing for Windows   https://strongthium.com/video-conferencing-dial-up-modem
 
         Website   https://strongthium.com
